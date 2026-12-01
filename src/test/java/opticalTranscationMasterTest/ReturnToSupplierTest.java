@@ -37,11 +37,11 @@ public class ReturnToSupplierTest extends BaseTest {
      // CLICK ADD ICON
         returnPage.clickAddNewReturnStock();
         
-        returnPage.selectGRNAndClickGo("V001-26-GN-0045");
+        returnPage.selectGRNAndClickGo("V001-26-GN-0041");
         
      // ===== ENTER RETURN QTY =====
         returnPage.enterReturnQty("CA26-0004", "5");
-        returnPage.enterReturnQty("CA26-0005", "4");
+        returnPage.enterReturnQty("CA26-0005", "5");
         
         returnPage.enterInvoiceNumber("INV-2026-005");
 
