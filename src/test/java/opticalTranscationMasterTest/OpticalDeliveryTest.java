@@ -13,8 +13,8 @@ import utils.ScreenshotUtil;
 
 public class OpticalDeliveryTest extends BaseTest {
 
-    private static final String FROM_DATE = "01/10/2026";
-    private static final String TO_DATE = "30/10/2026";
+    private static final String FROM_DATE = "01/11/2026";
+    private static final String TO_DATE = "30/12/2026";
 
     @Test
     public void verifyOpticalDeliverySearchWithDateFilter() {
