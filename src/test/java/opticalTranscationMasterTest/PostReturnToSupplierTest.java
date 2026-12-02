@@ -43,7 +43,7 @@ public class PostReturnToSupplierTest extends BaseTest {
         // ===== SELECT RECORD & POST =====
 
         returnPage.selectReturnRecordAndPost(
-                "V001-26-IR-001645"
+                "V001-26-IR-001646"
         );
 
         System.out.println(
