@@ -36,7 +36,7 @@ public class MultipleSuiteRunner {
 
             testng.run();
 
-            System.out.println("\n======================================");
+            System.out.println("\n=====================================");
             System.out.println(" SUITE RUN COMPLETED : " + i);
             System.out.println("======================================");
         }
