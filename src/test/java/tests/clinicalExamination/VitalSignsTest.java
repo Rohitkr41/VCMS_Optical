@@ -32,7 +32,7 @@ public class VitalSignsTest extends BaseTest {
         // ✅ Clinical Page actions
         ClinicalPage clinical = new ClinicalPage(driver);
 
-        clinical.searchByDate("01/09/2026", "30/10/2026");
+        clinical.searchByDate("01/10/2026", "30/12/2026");
         clinical.clickNewStatusIcon();
 
         // ✅ Vital Signs Flow
