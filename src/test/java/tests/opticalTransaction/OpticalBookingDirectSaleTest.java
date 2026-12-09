@@ -26,7 +26,7 @@ public class OpticalBookingDirectSaleTest extends BaseTest {
         List<String> vcmrNumbers = Arrays.asList(
                 "SGMF-BGT-26-0141",
                 "SGMF-BGT-26-0145",
-                "SGMF-BGT-26-0143"
+                "SGMF-BGT-26-0144"
         );
 
         for (String vcmrNo : vcmrNumbers) {
@@ -39,7 +39,7 @@ public class OpticalBookingDirectSaleTest extends BaseTest {
             bookingPage.selectPatientByVcmrNo(vcmrNo);
 
             bookingPage.addItemWithQuantity("FRAME", "fr", "FR26-0006", 4);
-            bookingPage.addItemWithQuantity("LENS", "le", "LE26-0007", 1);
+            bookingPage.addItemWithQuantity("LENS", "le", "LE26-0007", 2);
 
             String[][] discountData = {
                     {"HRBANA", "GENRAL DISCOUNT", "10", "Frame Discount"},
