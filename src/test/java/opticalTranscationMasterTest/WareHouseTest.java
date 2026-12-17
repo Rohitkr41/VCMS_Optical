@@ -42,8 +42,8 @@ public class WareHouseTest extends BaseTest {
         wareHousePage.fillDispatchDetails(
                 "By Courier",
                 "BLUE DART",
-                "500",
-                "trnx08978",
+                "200",
+                "trnx089768",
                 "Courier dispatched successfully"
         );
 
