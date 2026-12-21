@@ -55,7 +55,7 @@ public class DiagnosisAndAdviseTest extends BaseTest {
                     "SINGLE VISION GLASSES",     // Spectacles Type
                     "Patient will visit later",  // Other Remarks
                     true,                        // Hospital Visit Date checkbox
-                    "30/10/2026",                // Hospital Visit Date
+                    "30/12/2026",                // Hospital Visit Date
                     false,                       // Hold Patient
                     null,                        // Hold Reason
                     null                         // Hold Remarks
