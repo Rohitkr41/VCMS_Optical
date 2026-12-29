@@ -24,7 +24,7 @@ public class OpticalBookingAdvanceTest extends BaseTest {
         OpticalBookingAdvancePage bookingPage = new OpticalBookingAdvancePage(driver);
 
         List<String> vcmrNumbers = Arrays.asList(
-                "SGMF-BGT-26-0149",
+                "SGMF-BGT-26-0148",
                 "SGMF-BGT-26-0140",
                 "SGMF-BGT-26-0144"
         );
