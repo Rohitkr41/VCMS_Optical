@@ -27,7 +27,7 @@
 
 <!-- <suite name="Suite" parallel="classes" thread-count="5"> -->
 
-<suite name="TestSuite"  thread-count="5" >
+<suite name="TestSuite"  thread-count="4" >
 
   <test name="Test">
 
