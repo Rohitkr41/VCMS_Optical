@@ -16,7 +16,7 @@ public class LoginTest extends BaseTest {
         LoginPage login = new LoginPage(driver);
         
 
-        // Get credentials from config file
+        // Get credentials from config files
         String username = ConfigReader.getProperty("username");
         String password = ConfigReader.getProperty("password");
 
